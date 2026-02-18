@@ -265,7 +265,7 @@ select option {
 }
 
 ::-webkit-scrollbar {
-    width: 12px; /* Largura da barra */
+    width: 12px;
 }
 
 ::-webkit-scrollbar-track {
@@ -273,11 +273,10 @@ select option {
 }
 
 ::-webkit-scrollbar-thumb {
-    background-color: #555; /* Cor da barra (cinza discreto) */
-    border: 2px solid #292929; /* Uma borda pra separar do conteúdo */
+    background-color: #555;
+    border: 2px solid #292929;
 }
 
-/* Efeito Hover na barra */
 ::-webkit-scrollbar-thumb:hover {
-    background-color: #4a90e2; /* Fica azul quando passa o mouse */
+    background-color: #4a90e2; 
 }
