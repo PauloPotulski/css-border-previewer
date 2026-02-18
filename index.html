@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador de bordas CSS | Paulo Potulski</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flex-center flex-column">
+        <h1>Visualizador de bordas CSS</h1>
+        <h3>Altere o valor das bordas para visualizar</h3>
+    </div>
+
+    <div class="container grid-2 grid-center">
+        <div class="painel-relativo" id="painel-visual">
+            <div id="box-preview" class="quadrado"></div>
+            <div class="grupo-controle posicao-tl">
+                <input type="range" id="tl-slider" min="0" max="150" value="0">
+                <input type="number" id="tl-number" min="0" max="150" value="0">
+                <select id="tl-select"></select>
+            </div>
+            <div class="grupo-controle posicao-tr">
+                <input type="range" id="tr-slider" min="0" max="150" value="0">
+                <input type="number" id="tr-number" min="0" max="150" value="0">
+                <select id="tr-select"></select>
+            </div>
+            <div class="grupo-controle posicao-bl">
+                <input type="range" id="bl-slider" min="0" max="150" value="0">
+                <input type="number" id="bl-number" min="0" max="150" value="0">
+                <select id="bl-select"></select>
+            </div>
+            <div class="grupo-controle posicao-br">
+                <input type="range" id="br-slider" min="0" max="150" value="0">
+                <input type="number" id="br-number" min="0" max="150" value="0">
+                <select id="br-select"></select>
+            </div>
+        </div>
+        <div class="editor-window">
+            <div class="editor-header">
+                <div class="tab active" id="tab-css">CSS</div>
+                <div class="tab" id="tab-html">HTML</div>
+            </div>
+            <div class="editor-body"><pre><code id="code-output">.box {
+    <span class="prop">border-radius</span>: <span class="val">0px</span>;
+}
+</code></pre>
+                <button class="btn-copy">Copiar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
